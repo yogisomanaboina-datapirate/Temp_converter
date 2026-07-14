@@ -14,7 +14,7 @@ function convertTemperature(value, unit) {
   }
 }
 
-console.log(converttemperature(100, "C"));
-console.log(converttemperature(32, "F"));
-console.log(converttemperature(0, "C"));
-console.log(converttemperature(212, "F"));
+console.log(convertTemperature(100, "C"));
+console.log(convertTemperature(32, "F"));
+console.log(convertTemperature(0, "C"));
+console.log(convertTemperature(212, "F"));
